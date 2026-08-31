@@ -1,0 +1,18 @@
+INFO:     Started server process [9582]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37150 - "GET /app/health HTTP/1.1" 200 OK
+2026-08-12 11:17:28,022 - app.routers.auth_router - INFO - 用户登录请求: account=manager
+2026-08-12 11:17:28,284 - app.routers.auth_router - INFO - 管理员登录成功: account=manager, id=1
+INFO:     127.0.0.1:37166 - "POST /app/auth/login HTTP/1.1" 200 OK
+2026-08-12 12:05:24,186 - app.routers.auth_router - INFO - 用户登录请求: account=manager
+2026-08-12 12:05:24,423 - app.routers.auth_router - INFO - 管理员登录成功: account=manager, id=1
+INFO:     172.25.16.128:0 - "POST /app/auth/login HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
+INFO:     172.25.16.128:0 - "GET /app/meetings HTTP/1.1" 200 OK
